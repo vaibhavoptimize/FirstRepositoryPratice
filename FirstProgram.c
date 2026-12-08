@@ -5,5 +5,6 @@ int main(void) {
     printf("Creating a new branch.\n");
     printf("Created a new branch and switching to it.\n");
     printf("Committing changes to the new branch.\n");
+    pritnf("Make another commit to new branch.\n");
     return 0;
 }
